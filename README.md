@@ -1,33 +1,31 @@
 # Hi, I'm Riku / 林子軒
 
-**Electrical engineering student · Building interactive web experiences**
+**Electrical Engineering student · Independent developer building interactive software**
 
-I learn by building projects that turn ideas into something people can explore. This is my personal portfolio and learning space.
+I learn by building systems that turn technical ideas into clear, explorable experiences. This profile is my personal development space and a gateway to the projects I build through **Linku Tech**.
 
-[Explore Neblux](https://neblux.linku.tech) · [Linku Tech](https://github.com/linkuofficial)
+[Explore Neblux](https://neblux.linku.tech) · [Linku Tech](https://github.com/linku-tech) · [Website](https://linku.tech)
 
 ## Featured project — Neblux
 
-An interactive knowledge graph for following connections across science, technology, and the world around us.
+Neblux is an interactive knowledge and graph-based exploration project designed to make complex information easier to navigate, understand, and connect.
 
-Neblux brings together a visual graph and guided journeys called **Wonders**, with content in English, Traditional Chinese, and Japanese.
+It combines a visual graph with guided journeys called **Wonders**, with multilingual content across English, Traditional Chinese, and Japanese.
 
-I'm building Neblux under **Linku Tech**. Its official source repository lives at **linkuofficial/linku-neblux**.
+- **Explore:** follow guided journeys or browse connected concepts.
+- **Project focus:** knowledge visualization, interactive systems, and multilingual content.
+- **Development:** built and maintained under **Linku Tech**.
 
-- **Explore:** follow a guided journey or browse connected concepts.
-- **Project focus:** knowledge visualization, web interaction, and multilingual content.
-- **In the codebase:** JavaScript, Canvas, and structured JSON content.
-
-**[Open Neblux →](https://neblux.linku.tech)** · [Browse the official source](https://github.com/linkuofficial/linku-neblux)
+**[Open Neblux →](https://neblux.linku.tech)**
 
 ## Learning & interests
 
-- Building my programming foundations through hands-on projects.
-- Exploring how interfaces can make complex ideas easier to understand.
-- Learning about edge computing and electrical control as part of my engineering studies.
+- Building software through hands-on projects and iterative experimentation.
+- Exploring interfaces for complex information and interactive knowledge systems.
+- Studying electrical engineering while developing practical software and systems skills.
 
 ## Personal work & Linku Tech
 
-**Lin04200420** is where I share my learning and personal projects. **[Linku Tech / linkuofficial](https://github.com/linkuofficial)** is the brand account for projects such as Neblux.
+**Lin04200420** is my personal GitHub profile. **[Linku Tech](https://github.com/linku-tech)** is the organization I use for product development, experiments, and selected public technical work.
 
-[Linku Tech website](https://linku.tech)
+Most active product code remains private by default; selected components may be released publicly when they are useful for reuse, learning, or collaboration.
