@@ -1,6 +1,6 @@
 # Riku / 林子軒
 
-Electrical engineering student. I build interactive projects at [Linku Tech](https://linku.tech).
+I build interactive visualizations at [Linku Tech](https://linku.tech) and research scheduling and optimization for monitoring systems.
 
 ## Projects I built
 
